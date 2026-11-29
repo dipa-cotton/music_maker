@@ -24,6 +24,6 @@ this is the synth that connects to the edge of the board.
 | Rotary encoders | 10 | AliExpress | $0.50 | $5.00 | [Link](https://www.aliexpress.com/ssr/300000512/BundleDeals2) |
 | Op amps | 1 | DigiKey | $5.00 | $5.00 | [Link](https://www.digikey.com/en/products/base-product/texas-instruments/296/TL074/6562) |
 | Magnetic pogo connectors | 1 | AliExpress | $10.00 | $10.00 | [Link](https://www.aliexpress.us/item/3256805098127227.html) |
-| Custom PCBs | 1 | Self-funded | $40.00 | $0.00 | — |
+| Custom PCBs | 1 | Self-funded (JLCPCB) | $40.00 | $0.00 | — |
 | Estimated shipping | 1 | — | — | $0.00 | — |
 | **Grand Total** | | | | **$65.00** | |
