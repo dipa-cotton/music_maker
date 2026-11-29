@@ -14,3 +14,16 @@ these 2 parts connect together to form an octave, yay!
 <img width="1036" height="694" alt="Screenshot 2026-10-25 at 11 48 08 PM" src="https://github.com/user-attachments/assets/76c0f5e8-ffc5-422e-8522-6b0b106dd30f" />
 
 this is the synth that connects to the edge of the board.
+
+# Bill of Materials (BOM)
+
+| Item | Qty | Supplier | Cost/item | Total Cost | Link |
+|---|---:|---|---:|---:|---|
+| XIAO nRF52840 | 3 | Seeed Studio | $10.00 | $30.00 | [Link](https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html) |
+| Cherry MX switches | 1 | AliExpress | $15.00 | $15.00 | [Link](https://www.aliexpress.us/item/3256807705085808.html) |
+| Rotary encoders | 10 | AliExpress | $0.50 | $5.00 | [Link](https://www.aliexpress.com/ssr/300000512/BundleDeals2) |
+| Op amps | 1 | DigiKey | $5.00 | $5.00 | [Link](https://www.digikey.com/en/products/base-product/texas-instruments/296/TL074/6562) |
+| Magnetic pogo connectors | 1 | AliExpress | $10.00 | $10.00 | [Link](https://www.aliexpress.us/item/3256805098127227.html) |
+| Custom PCBs | 1 | Self-funded | $40.00 | $0.00 | — |
+| Estimated shipping | 1 | — | — | $0.00 | — |
+| **Grand Total** | | | | **$65.00** | |
