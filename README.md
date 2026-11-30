@@ -6,7 +6,6 @@ this is my music maker! it's a 3 part midi keyboard/synth that has a LOT of thou
 <img width="1286" height="1252" alt="image" src="https://github.com/user-attachments/assets/cc64c88f-27ec-4c71-ba04-4b6bec81723f" />
 <img width="1538" height="1256" alt="image" src="https://github.com/user-attachments/assets/e489a41f-eac3-40c3-8702-be52c412c0d4" />
 7 "piano" keys!
-asfsdfasfasdf
 ## 5 key section:
 <img width="312" height="750" alt="image" src="https://github.com/user-attachments/assets/1e7ce49e-db5c-47c2-b6cd-4115964088d1" />
 <img width="1806" height="1310" alt="image" src="https://github.com/user-attachments/assets/8624ca29-437b-49b6-8fb9-849a1824b6b4" />
