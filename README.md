@@ -3,12 +3,12 @@
 this is my music maker! it's a 3 part midi keyboard/synth that has a LOT of thought put into the design. It's able to connect using magnetic pogo connectors, has 2 outputs, communicates via xiao nrf5820, and has so so so many switches, sliders, and rotary encoders!
 
 ## features
-Modular design: three separate boards that click together magnetically, so you can use them alone or combined
-A full octave: the 7-key (white keys) and 5-key (black keys) sections join into 12 keys
-Mechanical key switches: Cherry MX switches as the "piano" keys
-Wireless: XIAO nRF52840 in every module (Bluetooth LE)
-Hands-on controls: 10 rotary encoders plus switches and sliders
-Analog synth section: TL074 quad op-amp for the audio/output stage
+- Modular design: three separate boards that click together magnetically, so you can use them alone or combined
+- A full octave: the 7-key (white keys) and 5-key (black keys) sections join into 12 keys
+- Mechanical key switches: Cherry MX switches as the "piano" keys
+- Wireless: XIAO nRF52840 in every module (Bluetooth LE)
+- Hands-on controls: lots of rotary encoders, switches, and sliders
+- Analog synth section: TL074 quad op-amp for the audio/output stage
 
 ### 7 key section:
 <img width="1286" height="1310" alt="image" src="https://github.com/user-attachments/assets/9de2d90c-1dbe-4cdd-bc7d-25d3f28aad4d" />
